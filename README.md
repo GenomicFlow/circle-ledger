@@ -1,5 +1,11 @@
 # CircleLedger
 
+[**Try CircleLedger Studio in your browser**](https://circleledger-studio.noisy-badge-8688.chatgpt.site) · [**Share feedback**](https://github.com/GenomicFlow/circle-ledger/discussions/1)
+
+The Studio web prototype offers an interactive map of supplied GenBank annotations, editable SVG and PNG exports, annotation coverage and comparison views, and local Rust/WebAssembly batch fingerprinting. Start with **Load demo**: the sample is fictional. It does not infer physical circularity, plasmid identity, functional annotations or true start/stop codons. The existing Python CLI is documented below.
+
+If you use CircleLedger in a publication or thesis, please cite: GenomicFlow (2026), *CircleLedger Studio* [Computer software], https://github.com/GenomicFlow/circle-ledger. No paper or DOI has been assigned.
+
 **The same circle should have the same fingerprint.**
 
 CircleLedger is a small, dependency-free Python utility for reproducible record bookkeeping. It identifies exactly equivalent circular DNA records even when their written starting position or strand differs. This is a prototype for detecting redundant records, not a biological interpretation engine.
