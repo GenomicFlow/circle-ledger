@@ -1,0 +1,12 @@
+>toy_a fictional 7-character string
+AACGTAG
+>toy_b same circular origin shifted
+GTAGAAC
+>toy_c same circle reverse complement
+CTACGTT
+>toy_d distinct
+AACGTCG
+>toy_e periodic example
+ATATAT
+>toy_f same periodic circle
+TATATA

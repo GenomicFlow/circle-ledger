@@ -1,0 +1,36 @@
+{
+  "fingerprint_scheme": "circle-ledger/v1:sha256:min-rotation-or-reverse-complement:iupac-literal",
+  "record_count": 6,
+  "fingerprint_count": 3,
+  "duplicate_group_count": 2,
+  "redundant_record_count": 3,
+  "groups": [
+    {
+      "sha256": "6bf26c72001e02bebbcafdf186ff376c07e915d2d4db9074abc46b7a694c2508",
+      "length_nt": 7,
+      "members": [
+        "toy_d"
+      ],
+      "size": 1
+    },
+    {
+      "sha256": "cecdd8902fc10908436130ce30ea35f832d89aa20101fafccd4d59950ff0ecd5",
+      "length_nt": 7,
+      "members": [
+        "toy_a",
+        "toy_b",
+        "toy_c"
+      ],
+      "size": 3
+    },
+    {
+      "sha256": "fc40fa4a9b598f2d21c6706ee3d08da8c410f5fd3ecfd2318258b9fd4289657c",
+      "length_nt": 6,
+      "members": [
+        "toy_e",
+        "toy_f"
+      ],
+      "size": 2
+    }
+  ]
+}
