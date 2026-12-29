@@ -1,0 +1,10 @@
+cff-version: "1.2.0"
+message: "If you use CircleLedger Studio in a paper, thesis or other research work, please cite this software using the metadata below."
+title: "CircleLedger Studio"
+type: software
+authors:
+  - name: "GenomicFlow"
+version: "prototype, 2026-12-28"
+date-released: "2026-12-28"
+url: "https://github.com/GenomicFlow/circle-ledger"
+abstract: "Early-stage scientific visualization and record-bookkeeping software. The hosted Studio displays supplied annotations and exports coordinate maps; the repository contains a separate Python fingerprinting CLI. Neither establishes biological circularity or identifies plasmids. Developed with AI coding assistance."
