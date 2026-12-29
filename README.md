@@ -1,5 +1,9 @@
 # CircleLedger
 
+[**Download the complete Studio source (ZIP)**](CircleLedger-Studio-source-2026-12-28.zip) · [**Run locally and reproduce tests**](STUDIO.md)
+
+The full Studio source is now publicly available for inspection, including HTML/JS, Rust/WASM, synthetic tests and third-party notices. No new project license is implied.
+
 [**Try CircleLedger Studio in your browser**](https://circleledger-studio.noisy-badge-8688.chatgpt.site) · [**Share feedback**](https://github.com/GenomicFlow/circle-ledger/discussions/1)
 
 The Studio web prototype offers an interactive map of supplied GenBank annotations, editable SVG and PNG exports, annotation coverage and comparison views, and local Rust/WebAssembly batch fingerprinting. Start with **Load demo**: the sample is fictional. It does not infer physical circularity, plasmid identity, functional annotations or true start/stop codons. The existing Python CLI is documented below.
