@@ -4,6 +4,8 @@
 
 This standalone source distribution corresponds to the public CircleLedger Studio prototype dated 2026-12-28, with the 2026-12-29 challenge and export attribution update. GenomicFlow maintains the project; the software was developed with AI coding assistance.
 
+[Open the browser app on GitHub Pages](https://genomicflow.github.io/circle-ledger/).
+
 ## Run locally
 
 Requires a modern browser with Canvas, Web Workers, WebAssembly and Web Crypto. No package installation or server backend is required. From this directory, run:

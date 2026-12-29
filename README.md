@@ -1,6 +1,6 @@
 # CircleLedger
 
-[**Download the current Studio source (ZIP)**](CircleLedger-Studio-source-2026-12-29.zip) · [**Run locally and reproduce tests**](STUDIO.md)
+[**Open CircleLedger Studio**](https://genomicflow.github.io/circle-ledger/) · [**Download the current Studio source (ZIP)**](CircleLedger-Studio-source-2026-12-29.zip) · [**Run locally and reproduce tests**](STUDIO.md)
 
 ![CircleLedger illustrative fictional coordinate map](social-preview.png)
 

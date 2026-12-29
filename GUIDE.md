@@ -1,6 +1,6 @@
 # Circular DNA sequence comparison and interactive GenBank visualization
 
-CircleLedger is a GenomicFlow prototype for exact sequence-representation bookkeeping and inspecting existing annotations. [Studio source and local launch instructions](STUDIO.md) · [Source and Python CLI](https://github.com/GenomicFlow/circle-ledger) · [Share feedback](https://github.com/GenomicFlow/circle-ledger/discussions/1).
+CircleLedger is a GenomicFlow prototype for exact sequence-representation bookkeeping and inspecting existing annotations. [Open Studio online](https://genomicflow.github.io/circle-ledger/) · [Local launch instructions](STUDIO.md) · [Source and Python CLI](https://github.com/GenomicFlow/circle-ledger) · [Share feedback](https://github.com/GenomicFlow/circle-ledger/discussions/1).
 
 ## 1. Compare exact circular DNA sequence representations
 
@@ -15,7 +15,7 @@ Assumptions: one independently established complete circular sequence per FASTA 
 
 ## 2. Explore existing GenBank annotations interactively and export SVG
 
-1. Launch CircleLedger Studio using [the local instructions](STUDIO.md), then select **Load demo** to explore the fictional sample.
+1. Open [CircleLedger Studio](https://genomicflow.github.io/circle-ledger/) or [run locally](STUDIO.md), then select **Load demo** to explore the fictional sample.
 2. Inspect the interactive map, select an annotated feature and navigate its display. The app visualizes supplied feature coordinates and annotations; it can also show annotation coverage and intervals not covered by supplied annotations.
 3. Try the editable SVG and PNG exports. SVG stays vector-based for editing and figure layout; PNG is a raster snapshot.
 4. When testing your own GenBank file, remember that the circular map is a coordinate visualization, not a physical 3D conformation. The prototype does not call genes, resolve biological start/stop codons, identify plasmids or infer intergenic function. The browser processes files locally; do not share confidential inputs or identifying report fields publicly.
