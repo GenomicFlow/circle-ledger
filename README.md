@@ -1,12 +1,14 @@
 # CircleLedger
 
-[**Download the complete Studio source (ZIP)**](CircleLedger-Studio-source-2026-12-28.zip) · [**Run locally and reproduce tests**](STUDIO.md)
+[**Download the current Studio source (ZIP)**](CircleLedger-Studio-source-2026-12-29.zip) · [**Run locally and reproduce tests**](STUDIO.md)
 
-The full Studio source is now publicly available for inspection, including HTML/JS, Rust/WASM, synthetic tests and third-party notices. No new project license is implied.
+![CircleLedger illustrative fictional coordinate map](social-preview.png)
 
-[**Try CircleLedger Studio in your browser**](https://circleledger-studio.noisy-badge-8688.chatgpt.site) · [**Share feedback**](https://github.com/GenomicFlow/circle-ledger/discussions/1)
+The full Studio source is publicly available for inspection, including HTML/JS, Rust/WASM, synthetic tests and third-party notices. No new project license is implied.
 
-The Studio web prototype offers an interactive map of supplied GenBank annotations, editable SVG and PNG exports, annotation coverage and comparison views, and local Rust/WebAssembly batch fingerprinting. Start with **Load demo**: the sample is fictional. It does not infer physical circularity, plasmid identity, functional annotations or true start/stop codons. The existing Python CLI is documented below.
+[**Two practical tutorials**](GUIDE.md) · [**Share feedback**](https://github.com/GenomicFlow/circle-ledger/discussions/1)
+
+The Studio web prototype offers an interactive map of supplied GenBank annotations, editable SVG and PNG exports, annotation coverage and comparison views, and local Rust/WebAssembly batch fingerprinting. Start with **30-sec challenge** or **Load demo**: both use fictional data. Exports retain software attribution metadata, with optional visible credit. It does not infer physical circularity, plasmid identity, functional annotations or true start/stop codons. The existing Python CLI is documented below.
 
 If you use CircleLedger in a publication or thesis, please cite: GenomicFlow (2026), *CircleLedger Studio* [Computer software], https://github.com/GenomicFlow/circle-ledger. No paper or DOI has been assigned.
 
